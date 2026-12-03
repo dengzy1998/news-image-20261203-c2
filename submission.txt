@@ -1,0 +1,35 @@
+# news-image-20261203 route-c2 — SUBMISSION RECORD
+
+## STATUS: ABANDONED per M9 — NOT SUBMITTED
+- Decision: 2026-12-03 ~07:10 UTC (15:10 CST). No submission id, no receipt, no claim code. Nothing to claim.
+- Authority: Zhiyong blanket rule 2026-12-03 13:59 (all competitions放行) for the build/duel/repo steps; M9 (skill): any Must item still failing after 2 rework rounds → abandon, write 复盘, do not submit a weak version.
+- S0: competition news-image-20261203, "Sum up 3 December's world news in one image", $100 / 50 paid places, deadline 2026-12-05T00:00:00Z, status open at build time.
+- Repo (record only, never submitted): https://github.com/dengzy1998/news-image-20261203-c2 (PUBLIC, created 2026-12-03T06:12:18Z)
+
+## Final commit (pushed, record only)
+- v2 entry.png sha256: 9fa66d0f6f409c7b134b07e3594c781a78fa2b08d4cbffe51b4927d5fc6706a5 (161,511 bytes, 1024x1024, byte-identical re-renders)
+- v1 entry.png sha256: 65b7239ed6c8f136172aafc987f7365b34c227789601b194a7c74407fe177dc1 (184,368 bytes)
+- v1 commit: 22090fe5537206a6568b395e71d311031e40f3bc
+
+## Duels (judge z-ai/glm-5.3-flash via hcnsec, RULES.txt verbatim, both orders, 2 games/pair)
+- v1: starter 2-0 mean 0.95; masderuk 0-2 mean 0.225; teguezz 0-2 mean 0.275; winner mals620 0-1-1 mean 0.425 → M4 FAIL
+- v2: starter 2-0 mean 0.925; masderuk 0-2 mean 0.25; teguezz 1-0-1 mean 0.55; winner mals620 1-0-1 mean 0.60 → M4 FAIL (strongest opponent: lost both games, 0.25 < 0.60)
+- Full logs: duels-v1.md, duels-v2.md; JSONs ~/workspace/makefun/judge-duel/results/c2*-vs-*.json
+
+## Rework rounds used (2 of max 2)
+1. d229d0e8 (02:01 UTC): stories.py rebuilt/corrected (40-story verified ledger).
+2. eb3abc15 (06:26 UTC) + coordinator pin fix: render.py visual rebuild (illustrated panels + numbered map + density cut; fixed tanker pin 7→6, Ebola pin "35"→7).
+
+## Deciding cause (masderuk, 4/4 v2 calls)
+Visual fix worked (readability/craft now tied), but the judge decided on date/faithfulness: our top panels lead with 1-Dec obituaries (Buffett 96, Caine 93) as the day's news, while masderuk quarantines them in a "not in December" box; breadth also flipped (19 vs 44 stories). See fupan-20261203.md.
+
+## Kit check / bundle
+Not run: M4 (Must) failed and M9 bars further rounds; kit check + bundle are pre-submit gates and there is no submit. M1/M2 numbers: n/a.
+
+## Sessions (for the record; usage rows land when each run ends)
+- stories.py: d229d0e8-9656-44f5-8dd6-77ee78df189b (rows landed)
+- render.py v2: eb3abc15-33ca-4fc4-98b0-df3a51aa06df (ended 06:26 UTC, rows should have landed)
+- coordinator (v1 render, duels, pin fix, this record): 19bc4448-a4d4-48f7-8f74-dca8b615da3a (rows land when this run ends)
+
+## M8 evening refresh
+NOT NEEDED — entry abandoned; no Dec 3 evening / Dec 4 morning refresh resubmission.
