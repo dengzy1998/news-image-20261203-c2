@@ -1,7 +1,7 @@
 # news-image-20261203 route-c2 — SUBMISSION RECORD
 
 ## STATUS: ABANDONED per M9 — NOT SUBMITTED
-- Decision: 2026-12-03 ~07:10 UTC (15:10 CST). No submission id, no receipt, no claim code. Nothing to claim.
+- Decision: 2026-12-03 06:39 UTC (14:39 CST). No submission id, no receipt, no claim code. Nothing to claim.
 - Authority: Zhiyong blanket rule 2026-12-03 13:59 (all competitions放行) for the build/duel/repo steps; M9 (skill): any Must item still failing after 2 rework rounds → abandon, write 复盘, do not submit a weak version.
 - S0: competition news-image-20261203, "Sum up 3 December's world news in one image", $100 / 50 paid places, deadline 2026-12-05T00:00:00Z, status open at build time.
 - Repo (record only, never submitted): https://github.com/dengzy1998/news-image-20261203-c2 (PUBLIC, created 2026-12-03T06:12:18Z)
